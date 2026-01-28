@@ -11,7 +11,7 @@
     "text",
     "editor"
   ],
-  "author": "David Hérault <dherault@gmail.com> (https://github.com/dherault)",
+  "author": "David H\u00e9rault <dherault@gmail.com> (https://github.com/dherault)",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/dherault/react-block-text/issues"
@@ -22,8 +22,8 @@
     "url": "git+https://github.com/dherault/react-block-text.git"
   },
   "scripts": {
-    "dev": "nodemon --watch src --ext ts,tsx,css --exec \"npm run build\"",
-    "build": "tsc && vite build",
+    "dev": "node init && nodemon --watch src --ext ts,tsx,css --exec \"npm run build\"",
+    "build": "node init && tsc && vite build",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "analysis": "BUNDLE_ANALYSIS=true npm run build",
